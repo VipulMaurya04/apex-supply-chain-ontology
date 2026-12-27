@@ -1,14 +1,9 @@
 # Apex Supply Chain Ontology – Governed Conversational Analytics on Snowflake
 
-**Team:** Snow Build · **Hackathon:** Snowflake CoCo CLI Hackathon (GCC Edition) · **Problem Statement #5:** Supply Chain Ontology and Governed Conversational Analytics
 
 > One trusted answer → continuously defended → simulated & prescribed → acted on.
 > Built end-to-end with **Snowflake Cortex Code (CoCo) CLI** – planning, development, execution and testing.
 
-| | |
-|---|---|
-| 🎬 **Demo video** | [Watch on Google Drive](https://drive.google.com/file/d/1cfdt2-JZBPlOPn7iv5BbIJnSr7AXEd9F/view?usp=drive_link) |
-| 🚀 **Live app** | [SC_ONTOLOGY.APP.SUPPLY_CHAIN_CONTROL_TOWER](https://app.snowflake.com/zhsbcwu/tn70880/#/streamlit-apps/SC_ONTOLOGY.APP.SUPPLY_CHAIN_CONTROL_TOWER) – Streamlit in Snowflake; requires Snowflake account access (reviewer login available on request). See [screenshots](#6-screenshots) and the [deck](docs/Snow_Build_CoCo_Hackathon_Deck.pdf). |
 | 📘 **User manual** | [docs/USER_MANUAL.md](docs/USER_MANUAL.md) – page-by-page guide to every metric, table, chart and button in the app |
 
 ---
