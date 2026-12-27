@@ -1,19 +1,10 @@
----
-created: 2026-09-28T15:45:44.750Z
-session: 80fef473-1521-4d9c-9542-b5f9324f5355
-working_directory: <project>/sc_ontology
----
+
 
 # Supply Chain Ontology & Governed Conversational Analytics
-## Hackathon Architecture & Implementation Blueprint: "Apex Industrial Components"
 
 ---
 
-### Region & Cortex Capability Assessment (AWS `ap-south-1`)
-* **Account Region**: AWS `ap-south-1` (Mumbai), Snowflake 10.35.101.
-* **Cross-Region Inference**: `CORTEX_ENABLED_CROSS_REGION` is **already enabled (`ANY_REGION`)**.
-* **Model Routing**: Cross-region routing allows seamless invocation of state-of-the-art models (`claude-3-5-sonnet`, `claude-3-7-sonnet`, `llama3.3-70b`).
-* **Required AI Grants**:
+
   ```sql
   GRANT DATABASE ROLE SNOWFLAKE.CORTEX_USER TO ROLE HACK_ROLE;
   GRANT DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER TO ROLE HACK_ROLE;
