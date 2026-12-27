@@ -2,7 +2,7 @@
 
 **App:** `SC_ONTOLOGY.APP.SUPPLY_CHAIN_CONTROL_TOWER` (Streamlit in Snowflake)
 **Open it:** Snowsight → Projects → Streamlit → SUPPLY_CHAIN_CONTROL_TOWER
-**URL:** https://app.snowflake.com/zhsbcwu/tn70880/#/streamlit-apps/SC_ONTOLOGY.APP.SUPPLY_CHAIN_CONTROL_TOWER
+**URL:** https://app.snowflake.com/#/streamlit-apps/SC_ONTOLOGY.APP.SUPPLY_CHAIN_CONTROL_TOWER
 **Version:** v2 (6 pages), with the 8 Oct 2026 fixes
 
 ---
